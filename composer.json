@@ -38,7 +38,7 @@
     "drupal/linked_field": "~1.0",
     "drupal/sharerich": "~1.0 || ~2.0",
     "drupal/blocktabs": "~1.0",
-    "drupal/simple_amp": "~1.0",
+    "drupal/simple_amp": "~1.0 || ~2.0 || ~3.0",
     "lullabot/amp": "~2.0",
     "drupal/subpathauto": "~1.0",
     "drupal/media_entity_pinterest": "~2.0",
